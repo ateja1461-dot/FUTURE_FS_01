@@ -1,0 +1,7 @@
+Requirements
+
+- Modern Web Browser (Chrome, Firefox, Edge, Safari)
+- HTML5
+- CSS3
+- JavaScript
+- Internet connection (for external libraries such as Bootstrap or Font Awesome)
